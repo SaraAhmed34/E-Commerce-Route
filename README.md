@@ -1,7 +1,7 @@
 # E-Commerce Frontend — Live Deployment
 
 **Live Demo:**
-https://66e04c47f9201430036a0043--storied-cannoli-406da5.netlify.app/login/
+https://finalprojectecommerc.netlify.app/login
 
 ---
 
@@ -12,11 +12,9 @@ The project is deployed on Netlify, and the login page can be accessed through t
 
 ---
 
-## Related Repositories
-- Frontend (this project): https://github.com/saloma03/E-commerce
-- Large-scale project (Roomly – frontend by me): https://github.com/Al-Mansori/Roomly/tree/main
 
----
+
+
 
 ## Features
 - Login and registration pages.
@@ -94,9 +92,9 @@ npm run build
 ---
 
 ## Contact
-**Salma Omar**  
+**Sara Ahmed**  
 📧 Add your personal email here  
-🔗 [GitHub Profile](https://github.com/saloma03)
+🔗 [GitHub Profile](https://github.com/SaraAhmed34/)
 
 ---
 
